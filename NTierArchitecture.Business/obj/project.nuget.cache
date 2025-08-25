@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "2shvV3C8atQ=",
+  "dgSpecHash": "W2eC9q34jM8=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Ali Can\\Source\\Repos\\AlpataBackEnd\\NTierArchitecture.Business\\NTierArchitecture.Business.csproj",
+  "projectFilePath": "C:\\Users\\Ali Can\\Source\\Repos\\OctaPullBackend\\NTierArchitecture.Business\\NTierArchitecture.Business.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Ali Can\\.nuget\\packages\\automapper\\12.0.1\\automapper.12.0.1.nupkg.sha512",
     "C:\\Users\\Ali Can\\.nuget\\packages\\automapper.extensions.microsoft.dependencyinjection\\12.0.1\\automapper.extensions.microsoft.dependencyinjection.12.0.1.nupkg.sha512",

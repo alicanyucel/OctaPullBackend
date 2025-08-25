@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("NTierArchitecture.WebApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a6ec9781261503b110568952dc4dd9284f99a9f5")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e73962286b13ce39948fde744deacb2eacfa4226")]
 [assembly: System.Reflection.AssemblyProductAttribute("NTierArchitecture.WebApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("NTierArchitecture.WebApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
